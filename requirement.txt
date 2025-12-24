@@ -1,0 +1,9 @@
+#step1 
+create the chatbot folder:uv init chatbot
+step2:cd chatbot
+step3:install the package: uv add google-generativeai python-dotenv chainlit
+step4:generate api key using this link
+https://aistudio.google.com/api-keys
+key:  AIzaSyDQiU0dEQ3h-BET_b6kHpMcop9CFs6iqjY
+
+step5:create .env file
